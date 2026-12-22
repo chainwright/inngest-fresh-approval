@@ -1,0 +1,22 @@
+{
+  "name": "inngest-fresh-approval",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "author": "Elite Product LLC",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "bash test/run.sh",
+    "test:early": "bash test/run.sh test/early_click.ts"
+  },
+  "dependencies": {
+    "inngest": "^4.28.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "inngest-cli": "^1.59.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}
